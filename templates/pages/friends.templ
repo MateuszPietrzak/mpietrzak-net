@@ -1,0 +1,16 @@
+package pages
+
+import "github.com/MateuszPietrzak/mpietrzak-net/templates/components"
+
+templ Friends() {
+	@components.Page() {
+		<div class="content">
+			@components.Navbar(components.Friends)
+			<main>
+				<h1>Friends</h1>
+				<p>Welcome to my website. It is currently under construction.</p>
+			</main>
+		</div>
+		@components.Footer()
+	}
+}

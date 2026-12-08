@@ -1,0 +1,27 @@
+package components
+
+type NavPage = int
+
+const (
+	Home NavPage = iota
+	Projects
+	Contact
+	Friends
+)
+
+func getClass(page NavPage, selected NavPage) string {
+	if page == selected {
+		return "selected"
+	}
+	return ""
+}
+
+templ Navbar(page NavPage) {
+	<nav>
+		<p>Mateusz Pietrzak</p>
+		<a href="/" class={ getClass(Home, page) }>Home</a>
+		<a href="/projects" class={ getClass(Projects, page) }>Projects</a>
+		<a href="/contact" class={ getClass(Contact, page) }>Contact</a>
+		<a href="/friends" class={ getClass(Friends, page) }>Friends</a>
+	</nav>
+}
