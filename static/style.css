@@ -32,7 +32,7 @@ a {
     font-size: large;
 }
 
-p {
+p, ul, ol {
     font-size: large;
     line-height: 1.4;
 }
