@@ -42,6 +42,11 @@ p {
     font-style: italic;
 }
 
+nav a:hover {
+    font-weight: bold;
+    font-style: italic;
+}
+
 .content {
     margin: 0;
     padding: 0;
