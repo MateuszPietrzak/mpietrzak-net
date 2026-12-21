@@ -20,6 +20,7 @@ func main() {
 
 	http.Handle("/projects/jumping-doodle", templ.Handler(projects.JumpingDoodle()))
 	http.Handle("/projects/advent-of-code", templ.Handler(projects.AdventOfCode()))
+	http.Handle("/projects/graphics-programming", templ.Handler(projects.GraphicsProgramming()))
 
 	fmt.Println("Listening on :9090")
 	http.ListenAndServe(":9090", nil)

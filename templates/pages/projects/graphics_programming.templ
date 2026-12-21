@@ -1,0 +1,92 @@
+package projects
+
+import "github.com/MateuszPietrzak/mpietrzak-net/templates/components"
+
+templ GraphicsProgramming() {
+	@components.Page() {
+		<div class="content">
+			@components.Navbar(components.Projects)
+			<main>
+                <h1>Graphics Programming</h1>
+
+                <p>
+                    I really enjoy making the computer emit graphics. I've been learning modern OpenGL since early high school,
+                    and later dabbled somewhat in WebGPU and Vulkan. Below is an incomplete list of small demos I made over the years.
+                    More can be found in my <a href="https://github.com/MateuszPietrzak/">GitHub</a> repositories.
+                </p>
+
+                <h2>Lorenz Attractor compute shader</h2>
+                <h3>Languages: C++, GLSL</h3>
+                <a href="https://github.com/MateuszPietrzak/OpenGL-lorenz-system">Repo link</a>
+                <p>
+                    To learn more about OpenGL 4's compute shader capabilities, I created a simple particle simulation
+                    that simulates a large number of points along the route of a Lorenz Attractor. After initial bootstrap,
+                    everything stays in the GPU VRAM, making it way faster to simulate than if the particles had to be
+                    updated using CPU's very limited parallelization features.
+                </p>
+
+                <div class="article-image">
+                    <iframe width="600px" height="400px"
+                        src="https://www.youtube.com/embed/9aicOIlKF0c">
+                    </iframe>
+                    <p>Video of running simulation. YouTube compression unfortunately blurs some parts.</p>
+                </div>
+
+                <h2>Hand-drawn post-processing effect</h2>
+                <h3>Languages: C++, GLSL</h3>
+                <a href="https://github.com/MateuszPietrzak/hand-drawn">Repo link</a>
+
+                <p>
+                    This post-processing pipeline is inspired by a video covering the effect by Acerola on YouTube.
+                    The idea is to quantize the image into only black and white pixels, in such a way that it looks
+                    like a dithered ink drawing with black outlines.
+                </p>
+
+                <div class="article-image">
+                    <img src="/static/images/hand_drawn_sphere.png"/>
+                    <p>A shaded sphere, demonstrating the effect.</p>
+                </div>
+
+                <div class="article-image">
+                    <img src="/static/images/hand_drawn_base.png"/>
+                    <p>More complex model, a lunar base I created in Blender at some point in the past.</p>
+                </div>
+
+                <h2>Image compression with quad trees</h2>
+                <h3>Languages: C</h3>
+                <a href="https://github.com/MateuszPietrzak/quadtree-image-compression">Repo link</a>
+
+                <p>
+                    This was a silly one-day project I made a while back. The idea is to partition the image into a quadtree,
+                    with pixels at leaves, and then continually merge the nodes if the colors are withing some threshold.
+                </p>
+
+                <div class="article-image">
+                    <img src="/static/images/compression_1.png" />
+                    <p>An image of a dog, using light compression.</p>
+                </div>
+                <div class="article-image">
+                    <img src="/static/images/compression_2.png" />
+                    <p>A more compressed version of the same image.</p>
+                </div>
+
+                <h2>Shadertoy ray marching demo</h2>
+                <h3>Languages: GLSL</h3>
+                <a href="https://www.shadertoy.com/view/4XffDn">Shadertoy link</a>
+
+                <p>
+                    Ever since learning about the ray marching technique, which is an alternative to ray tracing and rasterization,
+                    I wanted to create something that made use of it. Following Inigo Quilez's documentation of common shape representations
+                    using signed distance functions, I created the following sketch.
+                </p>
+
+                <div class="article-image">
+                    <img src="/static/images/sdf.png"/>
+                    <p>An object defined fully by CSG operations.</p>
+                </div>
+            </main>
+		</div>
+		@components.Footer()
+	}
+}
+
