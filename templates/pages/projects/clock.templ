@@ -7,8 +7,65 @@ templ Clock() {
 		<div class="content">
 			@components.Navbar(components.Projects)
 			<main>
-                <h1>Clock</h1>
-                <p>This page is still a work in progress.</p>
+                <h1>Procedural Digital-Analog Clock</h1>
+				<p>
+					By complete accident, I heard about an open call made by <a href="https://mrjoneswatches.com/">Mr. Jones Watches</a> company for 
+					a creative watch face design. An idea I had for quite some time already by then was, 
+					could a static dial and a spinning face mask be generated in such a way, that
+					digits would show through?	
+				</p>
+				<div class="article-image">
+					<video
+							autoplay
+							loop
+							muted
+							playsinline
+							preload="metadata"
+							aria-label="Clock animation"
+						>
+						<source src="/static/videos/clock.mp4" type="video/mp4" />
+					</video>
+					<p>The final clock design, working using only traditional mechanism, and no displays.</p>
+				</div>
+				<p>
+					I did not win the open call unfortunately, and did not yet get around to creating the clock 
+					physically myself, though it should not be particularly difficult to make at a wall clock scale.
+				</p>
+				<p>
+					My design process started in P5.js, which I like to use for miscellaneous creative coding projects.
+					I used it's canvas capabilities to generate a series of converging arcs, each 1/12th of a full circle,
+					and each at a different radius. Together, they show through just enough that one can make out the numbers
+					hidden beneath.
+				</p>
+				<div class="article-image">
+					<img src="/static/images/hour_dial_thick.png"/>
+					<p>The generated mask, always covering 1/12th of the area beneath.</p>
+				</div>
+				<p>
+					Next, I brought the mask into Blender, and created a shader that, given an hour of a day, can render objects
+					perfectly beneath the mask at this time.
+				</p>
+				<div class="article-image">
+					<img src="/static/images/clock_blender.png"/>
+					<p>Blender viewport showing the node graph, and the digits being partially rendered.</p>
+				</div>
+				<p>
+					The final dial design can be seen below. I'm very proud of this design, even if it did not win in the end.
+					The opportunity motivated me to create something creative and unique, possible thanks to my unique skill set.
+					I still find myself coming back to the project files just to stare at the animated render showing the different digits.
+				</p>
+				<div class="article-image">
+					<img src="/static/images/dial_thick.png"/>
+					<p>Final dial, showing all the digits at once, and the ring for the minute disk.</p>
+				</div>
+				<p>
+					Links:
+					<ul>
+						<li><a href="/static/docs/Digit_Hand_Clock.pdf">A process document for the competition</a></li>
+						<li><a href="https://editor.p5js.org/mateusz.jerzy.pietrzak/sketches/eRpr8uej2">Hour dial P5.js sketch</a></li>
+						<li><a href="https://editor.p5js.org/mateusz.jerzy.pietrzak/sketches/HXFNcHYjf">Minute dial P5.js sketch</a></li>
+					</ul>
+				</p>
             </main>
 		</div>
 		@components.Footer()
