@@ -21,6 +21,9 @@ func main() {
 	http.Handle("/projects/jumping-doodle", templ.Handler(projects.JumpingDoodle()))
 	http.Handle("/projects/advent-of-code", templ.Handler(projects.AdventOfCode()))
 	http.Handle("/projects/graphics-programming", templ.Handler(projects.GraphicsProgramming()))
+	http.Handle("/projects/3class", templ.Handler(projects.ThreeClass()))
+	http.Handle("/projects/code-golf", templ.Handler(projects.CodeGolf()))
+	http.Handle("/projects/clock", templ.Handler(projects.Clock()))
 
 	fmt.Println("Listening on :9090")
 	http.ListenAndServe(":9090", nil)

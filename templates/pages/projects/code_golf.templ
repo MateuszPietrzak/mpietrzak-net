@@ -1,0 +1,16 @@
+package projects
+
+import "github.com/MateuszPietrzak/mpietrzak-net/templates/components"
+
+templ CodeGolf() {
+	@components.Page() {
+		<div class="content">
+			@components.Navbar(components.Projects)
+			<main>
+                <h1>Code Golf</h1>
+                <p>This page is still a work in progress.</p>
+            </main>
+		</div>
+		@components.Footer()
+	}
+}
