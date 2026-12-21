@@ -7,8 +7,34 @@ templ ThreeClass() {
 		<div class="content">
 			@components.Navbar(components.Projects)
 			<main>
-                <h1>3Class</h1>
-                <p>This page is still a work in progress.</p>
+                <h1>Full stack SaaS application 3Class</h1>
+                <p>
+					The fist real project I worked on in a team was back in high school, during the 2020 pandemic.
+					As a part of our school's innovation lab 3-Lab, we were tasked with developing from the ground up
+					a full SaaS solution that would match high school students with volunteers, at a time where
+					a lot of primary schools in Poland could not keep up the teaching standards due to the lockdown.
+				</p>
+
+				<div class="article-image">
+					<img src="/static/images/3class_page.jpg"/>
+					<p>Landing page of the system.</p>
+				</div>
+
+				<p>
+					I worked across the full stack, but mainly the frontend using Next.js, and designing the 
+					PostgreSQL schema. The backend was written in Rust, using sqlx for interfacing with the database,
+					and Actix for serving HTTP requests.
+				</p>
+
+				<div class="article-image">
+					<img src="/static/images/3class_dash.jpg"/>
+					<p>A screenshot of a volunteer panel of the system.</p>
+				</div>
+
+				<p>
+					The project was a success at a time, providing students with more than 5 thousand hours of free
+					tutoring lessons to students in need. Unfortunately, the website is no longer operational as of today.
+				</p>
             </main>
 		</div>
 		@components.Footer()
