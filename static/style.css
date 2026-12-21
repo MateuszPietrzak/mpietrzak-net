@@ -88,20 +88,26 @@ footer, footer a {
 }
 
 .article-image {
+    margin-top: 1rem;
     min-width: 100%;
     width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    color: gray;
 }
 
-.article-image img {
-    max-width: 80%;
+.article-image img, .article-image video {
+    max-width: 50%;
 }
 
 .article-image p {
     margin: 0.5rem;
+}
+
+img, video {
+    max-width: 100%;
 }
 
 @media screen and (max-width: 1000px) {
@@ -117,6 +123,10 @@ footer, footer a {
     }
     main {
         min-width: 0;
+        max-width: 100%;
+    }
+
+    .article-image img, .article-image video {
         max-width: 100%;
     }
 }

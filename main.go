@@ -5,6 +5,7 @@ import (
 	"net/http"
 
 	"github.com/MateuszPietrzak/mpietrzak-net/templates/pages"
+	"github.com/MateuszPietrzak/mpietrzak-net/templates/pages/projects"
 	"github.com/a-h/templ"
 )
 
@@ -17,7 +18,9 @@ func main() {
 	http.Handle("/contact", templ.Handler(pages.Contact()))
 	http.Handle("/friends", templ.Handler(pages.Friends()))
 
-	fmt.Println("Listening on :8080")
-	http.ListenAndServe(":8080", nil)
+	http.Handle("/projects/jumping-doodle", templ.Handler(projects.JumpingDoodle()))
+
+	fmt.Println("Listening on :9090")
+	http.ListenAndServe(":9090", nil)
 
 }

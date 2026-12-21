@@ -1,0 +1,66 @@
+package projects
+
+import "github.com/MateuszPietrzak/mpietrzak-net/templates/components"
+
+templ JumpingDoodle() {
+	@components.Page() {
+		<div class="content">
+			@components.Navbar(components.Projects)
+			<main>
+                <h1>Jumping Doodle</h1>
+				<p>
+					As a part of Computer Organization course at TU Delft, I, together with a friend, created a fully functional game
+					in Z80 based assembly for the GameBoy and GameBoy Color. The game is complete with menus,
+					music, persistent leaderboard, and can use a nicer color palette if it detetcs GameBoy Color hardware.
+				</p>
+
+				<div class="article-image">
+					<img src="/static/images/gb_full.jpg"/>
+					<p>The game running on a real GameBoy Color hardware.</p>
+				</div>
+
+				<p>
+					The architecture is very limited, making the project an interesting study in optimization.
+					All available registers are 8-bit, and only very basic arithmetic operators can be used, not even multiplication
+					is available in the ALU.
+				</p>
+
+				<p>
+					My main big challenge was implementing player physics and collisions.
+					This had to be done by implementing the classic Euler integration, keeping player posision at a sub-pixel level,
+					making for visually smooth and pleasing motion. The collisions were detected by sampling the tilemap directly:
+					GameBoy under the hood uses a large, scrollable map that elements from a tileset can be written to and read from.
+				</p>
+
+				<div class="article-image">
+					<video
+						autoplay
+						loop
+						muted
+						playsinline
+						preload="metadata"
+						poster="/media/clip-poster.jpg"
+						aria-label="Short looping preview of ..."
+					>
+						<source src="/static/videos/jd.mp4" type="video/mp4" />
+					</video>
+					<p>The game running in a debugger with the tilemap scrolling visible.</p>
+				</div>
+
+				<p>
+					Apart from the basic player interaction, I also implemented the powerup system, and the fly enemy
+					which defeats the protagonist in the video above. I had to come up with pretty creative solutions
+					to keep track of all of the state, while being severely capped by the amount of clock cycles available
+					between frames.
+				</p>
+
+				<p>
+					Overall, a thing that this project taught me the most was keeping a growing codebase clean and maintainable,
+					ensuring not only that I can continue implementing more features as time goes on, but also that anyone that
+					collaborates with me also has an easy time figuring out how everything I did fits together.
+				</p>
+            </main>
+		</div>
+		@components.Footer()
+	}
+}
