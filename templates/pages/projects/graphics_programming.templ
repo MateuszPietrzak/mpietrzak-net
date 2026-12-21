@@ -26,11 +26,18 @@ templ GraphicsProgramming() {
                 </p>
 
                 <div class="article-image">
-                    <iframe
-                        allowfullscreen
-                        src="https://www.youtube.com/embed/9aicOIlKF0c">
-                    </iframe>
-                    <p>Video of running simulation. YouTube compression unfortunately blurs some parts.</p>
+					<video
+						autoplay
+						loop
+						muted
+						playsinline
+						preload="metadata"
+						poster="/media/clip-poster.jpg"
+						aria-label="Lorenz attractor"
+					>
+						<source src="/static/videos/lorenz.mp4" type="video/mp4" />
+					</video>
+                    <p>Video of running simulation.</p>
                 </div>
 
                 <h2>Hand-drawn post-processing effect</h2>
