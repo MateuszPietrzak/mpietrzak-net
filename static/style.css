@@ -112,6 +112,16 @@ footer, footer a {
     margin: 0.5rem;
 }
 
+iframe {
+    display: block;
+    width: 100%;
+    min-width: 50%;
+    max-width: 50%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
 img, video {
     max-width: 100%;
 }
@@ -140,6 +150,11 @@ img, video {
     }
 
     .article-image img, .article-image video {
+        max-width: 100%;
+    }
+
+    .article-image iframe {
+        min-width: 100%;
         max-width: 100%;
     }
 }
