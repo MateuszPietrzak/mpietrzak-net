@@ -19,6 +19,7 @@ func main() {
 	http.Handle("/friends", templ.Handler(pages.Friends()))
 
 	http.Handle("/projects/jumping-doodle", templ.Handler(projects.JumpingDoodle()))
+	http.Handle("/projects/advent-of-code", templ.Handler(projects.AdventOfCode()))
 
 	fmt.Println("Listening on :9090")
 	http.ListenAndServe(":9090", nil)

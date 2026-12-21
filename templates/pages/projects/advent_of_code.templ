@@ -1,0 +1,50 @@
+package projects
+
+import "github.com/MateuszPietrzak/mpietrzak-net/templates/components"
+
+templ AdventOfCode() {
+	@components.Page() {
+		<div class="content">
+			@components.Navbar(components.Projects)
+			<main>
+                <h1>Advent of Code</h1>
+
+                <p>
+                    Every year since starting the university, I'm waiting for December to be able to follow Eric Wastl's Advent of Code.
+                    It's an opportunity for me to prove to myself that I still have what it takes to write code, especially
+                    since later days can become very challenging.
+                </p>
+
+                <p>
+                    I never use any AI in implementing the problems: I have no doubt in my mind that every major model available today
+                    can one-shot every one of those solutions, but I strongly believe that I have to come up with both conceptual solutions,
+                    as well as the implementation myself to actually learn and develop.
+                </p>
+
+                <div class="article-image">
+                    <img src="/static/images/aoc_calendars.jpg"/>
+                    <p>Completed calendars for the last four years.</p>
+                </div>
+
+                <p>
+                    In 2023, just around December, I got interested in Erlang/OTP, and decided to implement the year in Elixir, which is
+                    a functional language, just like Erlang, that compiles to the same virtual machine, but is more modern. Overall,
+                    I had good experience, despite the language not being particularly suited for this type of programming.
+                    Only one day had an algorithm that was just too annoying to solve without a global state, so I cut my losses and implemented it in C++ instead.
+                </p>
+
+                <p>
+                    Then, for the next two years I implemented the problems in OCaml. It's in my opinion a perfect functional language
+                    {"for"} this type of task. It's pure functions-first, but allows for some mutable state when needed, and Base and Core
+                    libraries bring in a lot of utility for me to focus on the solutions.
+                </p>
+
+                <p>
+                    In 2026, I had a bit less motivation to pick up a new language, so I implemented it in C++, which is a language
+                    I feel by far the most comfortable in overall.
+                </p>
+            </main>
+		</div>
+		@components.Footer()
+	}
+}
